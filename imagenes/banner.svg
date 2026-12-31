@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
+  <defs>
+    <pattern id="fibra" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#050505"/><circle cx="0" cy="0" r="1.6" fill="#161616"/><circle cx="6" cy="6" r="1.6" fill="#161616"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .pista{fill:none;stroke:#0f3d24;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+      .pulso{fill:none;stroke:#00e676;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:28 600;filter:url(#glow);animation:corre 3.2s linear infinite}
+      .p2{animation-delay:-0.8s}.p3{animation-delay:-1.6s}.p4{animation-delay:-2.4s}.p5{animation-delay:-1.1s}.p6{animation-delay:-2s}
+      @keyframes corre{from{stroke-dashoffset:628}to{stroke-dashoffset:0}}
+      .via{fill:#050505;stroke:#007a33;stroke-width:2.5}
+      .cursor{animation:parpadeo 1s steps(1) infinite}
+      @keyframes parpadeo{50%{opacity:0}}
+      .linea{fill:none;stroke:#e8e8e8;stroke-width:3;stroke-linecap:round}
+      .sensor{animation:sensor 1.6s ease-in-out infinite}
+      @keyframes sensor{0%,100%{opacity:.2}50%{opacity:1}}
+    </style>
+  </defs>
+  <rect width="1000" height="230" fill="url(#fibra)"/>
+  <path class="pista" d="M0 40 H90 L130 80 H230"/><path class="pulso" d="M0 40 H90 L130 80 H230"/>
+  <path class="pista" d="M0 115 H160 L190 145 H240"/><path class="pulso p2" d="M0 115 H160 L190 145 H240"/>
+  <path class="pista" d="M0 190 H70 L110 150 H180"/><path class="pulso p3" d="M0 190 H70 L110 150 H180"/>
+  <path class="pista" d="M1000 45 H900 L860 85 H770"/><path class="pulso p4" d="M1000 45 H900 L860 85 H770"/>
+  <path class="pista" d="M1000 120 H850 L815 155 H760"/><path class="pulso p5" d="M1000 120 H850 L815 155 H760"/>
+  <path class="pista" d="M1000 195 H930 L890 160 H820"/><path class="pulso p6" d="M1000 195 H930 L890 160 H820"/>
+  <circle class="via" cx="230" cy="80" r="6"/><circle class="via" cx="240" cy="145" r="6"/><circle class="via" cx="180" cy="150" r="6"/>
+  <circle class="via" cx="770" cy="85" r="6"/><circle class="via" cx="760" cy="155" r="6"/><circle class="via" cx="820" cy="160" r="6"/>
+  <text x="500" y="105" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="54" font-weight="700" font-style="italic" fill="#ffffff">REGLETA 16<tspan class="cursor" font-weight="400" dx="4">_</tspan></text>
+  <text x="500" y="145" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Arial,sans-serif" font-size="18" letter-spacing="3" fill="#9aa4ad">QRE1113 · 74HCT4067 · V1</text>
+  <g fill="#00e676">
+    <circle class="sensor" cx="410" cy="180" r="3.5" style="animation-delay:0.0s"/>
+    <circle class="sensor" cx="422" cy="180" r="3.5" style="animation-delay:0.1s"/>
+    <circle class="sensor" cx="434" cy="180" r="3.5" style="animation-delay:0.2s"/>
+    <circle class="sensor" cx="446" cy="180" r="3.5" style="animation-delay:0.3s"/>
+    <circle class="sensor" cx="458" cy="180" r="3.5" style="animation-delay:0.4s"/>
+    <circle class="sensor" cx="470" cy="180" r="3.5" style="animation-delay:0.5s"/>
+    <circle class="sensor" cx="482" cy="180" r="3.5" style="animation-delay:0.6s"/>
+    <circle class="sensor" cx="494" cy="180" r="3.5" style="animation-delay:0.7s"/>
+    <circle class="sensor" cx="506" cy="180" r="3.5" style="animation-delay:0.8s"/>
+    <circle class="sensor" cx="518" cy="180" r="3.5" style="animation-delay:0.9s"/>
+    <circle class="sensor" cx="530" cy="180" r="3.5" style="animation-delay:1.0s"/>
+    <circle class="sensor" cx="542" cy="180" r="3.5" style="animation-delay:1.1s"/>
+    <circle class="sensor" cx="554" cy="180" r="3.5" style="animation-delay:1.2s"/>
+    <circle class="sensor" cx="566" cy="180" r="3.5" style="animation-delay:1.3s"/>
+    <circle class="sensor" cx="578" cy="180" r="3.5" style="animation-delay:1.4s"/>
+    <circle class="sensor" cx="590" cy="180" r="3.5" style="animation-delay:1.5s"/>
+  </g>
+  <rect y="227" width="1000" height="3" fill="#004d26"/>
+</svg>

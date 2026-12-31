@@ -1,0 +1,9 @@
+﻿#,Cantidad,Valor / Descripción,Designadores,Footprint,Número de parte (MPN),Fabricante,LCSC,Nota
+1,16,Sensor óptico reflectivo,S0–S15,OPTO-SMD QRE1113GR,QRE1113GR,onsemi,C232862,Alternativa más económica: ITR8307
+2,1,Multiplexor analógico 16 canales,U0,TSSOP-24,"74HCT4067PW,118",Nexperia,C547734,
+3,16,47kΩ 1%,R0–R15,R0603,AC0603FR-0747KL,YAGEO,C111134,Resistencia de emisor de cada fototransistor
+4,8,100Ω,R20–R27,R0603,SCR0603J100R,VO,C3017758,Una por cada par de LEDs IR en serie
+5,2,1kΩ 1%,"R30,R31",R0603,RC0603FR-071KL,YAGEO,C22548,
+6,2,LED 0603,"LED3,LED4",LED0603,XL-1608SURC-06,XINGLIGHT,C965799,
+7,1,100nF 50V X7R,C1,C0603,CC0603KRX7R9BB104,YAGEO,C14663,Corregido: en el proyecto tenía un código de 100 pF
+8,1,Conector FPC 8 pines 0.5mm,FPC1,FFC-SMD 0.5mm 8P,FFC05001-08SBA124W5M,TXGA,C456419,

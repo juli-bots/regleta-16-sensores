@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="42" viewBox="0 0 1000 42">
+  <defs><style>.b{animation:brillo 3s ease-in-out infinite}@keyframes brillo{0%,100%{opacity:0}50%{opacity:.35}}</style>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00e676" stop-opacity="0"/><stop offset=".5" stop-color="#00e676"/><stop offset="1" stop-color="#00e676" stop-opacity="0"/></linearGradient></defs>
+  <rect width="1000" height="42" rx="2" fill="#004d26"/>
+  <rect class="b" x="600" width="400" height="42" fill="url(#g)"/>
+  <rect y="39" width="1000" height="3" fill="#003a1d"/>
+  <text x="16" y="27" font-family="system-ui,-apple-system,'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2.4" fill="#ffffff">ARCHIVOS Y FABRICACIÓN</text>
+</svg>
